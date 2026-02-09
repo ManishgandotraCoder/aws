@@ -1,0 +1,6 @@
+node-app/node_modules
+react-app/node_modules
+react-app/build
+node-app/dist
+node-app/build
+node-app/dist
